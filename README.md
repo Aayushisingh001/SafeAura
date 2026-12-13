@@ -1,8 +1,7 @@
 # SafeAura
 
 ![Release](https://img.shields.io/github/v/release/Aayushisingh001/SafeAura?color=blue)
-![License](https://img.shields.io/github/license/Aayushisingh001/SafeAura)
-![Privacy](https://img.shields.io/badge/Privacy-First-success)
+[![License](https://img.shields.io/badge/License-Proprietary-blue)](LICENSE)![Privacy](https://img.shields.io/badge/Privacy-First-success)
 ![Cost](https://img.shields.io/badge/Cost-Free-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-Web-blueviolet)
 ![Security](https://img.shields.io/badge/CodeQL-Enabled-green)
