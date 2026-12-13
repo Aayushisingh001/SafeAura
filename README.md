@@ -8,6 +8,11 @@
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero-orange)
 
 
+[![Launch SafeAura](https://img.shields.io/badge/Launch-SafeAura-0078D4?style=for-the-badge&logo=github)](https://aayushisingh001.github.io/SafeAura/)
+
+
+
+
 **Digital safety without paywalls.** Developed by Aayushi Singh.
 
 A dependency-free, browser-first cybersecurity utility. Nine tools: scam/URL indicators, text redaction, password guidance, decoded UPI inspection, SHA-256, photo re-encoding, habit assessment, incident guidance and a sample awareness challenge. No accounts or paid APIs.
